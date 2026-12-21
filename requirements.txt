@@ -1,0 +1,12 @@
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+streamlit
+langchain-tavily
+python-dotenv
+beautifulsoup4
+readability-lxml
+trafilatura
+requests
+lxml
