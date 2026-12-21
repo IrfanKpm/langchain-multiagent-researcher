@@ -3,7 +3,7 @@ import certifi
 import requests
 from dotenv import load_dotenv
 
-from langchain.tools import tools 
+from langchain.tools import tool
 from langchain_google_genai import ChatGoogleGenerativeAI
 from tavily import TavilyClient
 
@@ -16,7 +16,7 @@ TAVILY_API_KEY = os.getenv('TAVILY_API_KEY')
 
 tavily = TavilyClient(api_key=TAVILY_API_KEY)
 
-@tools
+@tool
 def search_tool(query: str) -> str:
    """Search the web for recent and up-to-date information about a given query using Tavily."""
    results = tavily.search(query=query,max_results=5)
