@@ -1,7 +1,4 @@
-import os
-import certifi
 import requests
-from dotenv import load_dotenv
 
 from langchain.tools import tool
 from tavily import TavilyClient
@@ -11,11 +8,8 @@ from readability import Document
 import trafilatura
 import re
 
-#------------------------------------------------------
-load_dotenv()
-os.environ['SSL_CERT_FILE'] = certifi.where()
-TAVILY_API_KEY = os.getenv('TAVILY_API_KEY')
-#-------------------------------------------------------
+from src.config.settings import TAVILY_API_KEY
+
 
 tavily = TavilyClient(api_key=TAVILY_API_KEY)
 
