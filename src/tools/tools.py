@@ -4,7 +4,6 @@ import requests
 from dotenv import load_dotenv
 
 from langchain.tools import tool
-from langchain_google_genai import ChatGoogleGenerativeAI
 from tavily import TavilyClient
 
 from bs4 import BeautifulSoup
@@ -15,7 +14,6 @@ import re
 #------------------------------------------------------
 load_dotenv()
 os.environ['SSL_CERT_FILE'] = certifi.where()
-GEMINI_API_KEY = os.getenv('GEMINI_API_KEY')
 TAVILY_API_KEY = os.getenv('TAVILY_API_KEY')
 #-------------------------------------------------------
 
