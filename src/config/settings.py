@@ -22,3 +22,5 @@ if not TAVILY_API_KEY:
 # Keeping them separate allows us to easily switch to different models
 RESEARCH_MODEL = "gemini-3.5-flash-lite"
 READER_MODEL = "gemini-3.5-flash-lite"
+WRITER_MODEL = "gemini-3.5-flash-lite"
+CRITIC_MODEL = "gemini-3.5-flash-lite"
